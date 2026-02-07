@@ -1,7 +1,0 @@
-# ninja log v7
-0	370	1768753068595310134	CMakeFiles/MyOpengl.dir/input.cpp.o	30761162fcf0013f
-1	442	1768753068595748406	CMakeFiles/MyOpengl.dir/src/gl.c.o	99f55091849bf0fa
-1	472	1768753068595542248	CMakeFiles/MyOpengl.dir/stb_image.cpp.o	4abd44794ec2e2c9
-0	510	1768753068595145798	CMakeFiles/MyOpengl.dir/Shader.cpp.o	6fa08b7714448009
-0	857	1768753068593767823	CMakeFiles/MyOpengl.dir/main.cpp.o	b7149ef552202c52
-857	925	1768753069450767767	MyOpengl	2ef94fbde1c4c61d

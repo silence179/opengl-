@@ -1,3 +1,0 @@
-/home/silence/myfiles/opengl_files/build/CMakeFiles/MyOpengl.dir
-/home/silence/myfiles/opengl_files/build/CMakeFiles/edit_cache.dir
-/home/silence/myfiles/opengl_files/build/CMakeFiles/rebuild_cache.dir
